@@ -21,6 +21,7 @@ function App() {
       if (imcResult >= item.min && imcResult <= item.max) {
         setInfo(item.info);
         setInfoClass(item.infoClass);
+        setComplexity(item.complexity);
       }
     });
 
@@ -32,11 +33,13 @@ function App() {
     setImc("");
     setInfo("");
     setInfoClass("");
+    setComplexity("");
   };
 
   const [imc, setImc] = useState("");
   const [info, setInfo] = useState("");
   const [infoClass, setInfoClass] = useState("");
+  const [complexity, setComplexity] = useState("");
 
   return (
     <div className="container">
@@ -49,6 +52,7 @@ function App() {
           imc={imc}
           info={info}
           infoClass={infoClass}
+          complexity={complexity}
           resetCalc={resetCalc}
         />
       )}

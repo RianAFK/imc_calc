@@ -6,6 +6,7 @@ export const data = [
         info: "Econômico",
         infoClass: "medium",
         otherinfo: "Landing Page",
+        complexity: "Baixa",
     },
     {
         min: 751,
@@ -14,6 +15,7 @@ export const data = [
         info: "Profissional",
         infoClass: "low",
         otherinfo: "E-commerce",
+        complexity: "Média",
     },
     {
         min: 2501,
@@ -22,5 +24,6 @@ export const data = [
         info: "Enterprise",
         infoClass: "good",
         otherinfo: "Sistema Customizado",
+        complexity: "Alta",
     },
 ];
